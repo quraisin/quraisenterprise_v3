@@ -196,8 +196,9 @@ a{text-decoration:none;color:inherit;}
 
 /* ===================== SECTIONS ===================== */
 section{padding:100px 0;}
-#portfolio{background:var(--bg-2);border-top:1px solid var(--border);border-bottom:1px solid var(--border);}
+#about{padding-top:64px;background:var(--bg-2);border-top:1px solid var(--border);border-bottom:1px solid var(--border);}
 .sec-head{margin-bottom:48px;}
+.sec-head .section-breadcrumb{margin-bottom:10px;}
 .sec-head .k{
   font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:var(--mint);
   margin-bottom:10px;display:block;
@@ -255,22 +256,15 @@ section{padding:100px 0;}
 .p-title{font-size:14.5px;font-weight:600;font-family:'Space Grotesk',sans-serif;}
 
 /* ===================== ABOUT ===================== */
-.about-title{font-size:clamp(24px,3.6vw,36px);font-weight:600;margin-bottom:20px;line-height:1.3;}
-.about-desc{color:var(--muted);margin-bottom:16px;font-size:15px;}
-.stack-pill{
-  font-family:'IBM Plex Mono',monospace;font-size:12px;border:1px solid var(--border);
-  color:var(--muted);padding:7px 14px;border-radius:100px;
-}
-.about-overview{margin-bottom:56px;}
-.about-overview .badge-pill{margin-bottom:18px;}
-.about-overview .about-desc:last-of-type{margin-bottom:0;}
+.about-overview{margin-bottom:28px;}
+.about-overview .badge-pill{margin-bottom:0;}
 .experience-section-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:20px;padding-bottom:16px;border-bottom:1px solid var(--border);}
 .experience-kicker,.experience-count,.experience-period{font-family:'IBM Plex Mono',monospace;}
 .experience-kicker{display:block;color:var(--mint);font-size:11px;letter-spacing:.5px;margin-bottom:5px;}
 .experience-section-heading h3{font-size:23px;font-weight:600;margin:0;}
 .experience-count{padding:6px 9px;border:1px solid var(--border);border-radius:6px;color:var(--muted);font-size:10px;white-space:nowrap;}
 .experience-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;}
-.experience-entry{min-width:0;padding:23px 24px;background:var(--card);border:1px solid var(--border);border-radius:14px;}
+.experience-entry{min-width:0;padding:23px 24px;background:linear-gradient(145deg,#222533,var(--card) 78%);border:1px solid rgba(139,127,255,.16);border-radius:14px;}
 .experience-entry-featured{grid-column:1/-1;}
 .experience-entry-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;}
 .experience-entry-heading h4{font-family:'Space Grotesk',sans-serif;color:var(--text);font-size:17px;font-weight:600;margin:0;}
@@ -354,7 +348,7 @@ footer{padding:36px 0 32px;}
 @media(max-width:575.98px){
   .hero-contact-grid{grid-template-columns:1fr;}
   .hero-contact-linkedin{grid-column:auto;}
-  .about-overview{margin-bottom:42px;}
+  #about{padding-top:48px;}
   .experience-entry{padding:18px;}
   .skill-panel{border-radius:16px;}
   .skill-panel-bar{min-height:48px;padding:0 15px;}

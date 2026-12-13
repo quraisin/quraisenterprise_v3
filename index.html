@@ -46,8 +46,8 @@
     <div class="collapse navbar-collapse d-none d-lg-flex">
       <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
         <li class="nav-item"><a class="nav-link scroll-link active" href="#home">Home</a></li>
-        <li class="nav-item"><a class="nav-link scroll-link" href="#portfolio">Portfolio</a></li>
         <li class="nav-item"><a class="nav-link scroll-link" href="#about">About Me</a></li>
+        <li class="nav-item"><a class="nav-link scroll-link" href="#portfolio">Portfolio</a></li>
         <li class="nav-item ms-lg-2">
           <a href="https://wa.me/6281385173056" target="_blank" class="btn btn-nav-cta">Contact Me <i class="bi bi-arrow-right"></i></a>
         </li>
@@ -65,8 +65,8 @@
   <div class="offcanvas-body d-flex flex-column">
     <ul class="navbar-nav">
       <li class="nav-item"><a class="nav-link scroll-link" href="#home">Home</a></li>
-      <li class="nav-item"><a class="nav-link scroll-link" href="#portfolio">Portfolio</a></li>
       <li class="nav-item"><a class="nav-link scroll-link" href="#about">About Me</a></li>
+      <li class="nav-item"><a class="nav-link scroll-link" href="#portfolio">Portfolio</a></li>
     </ul>
     <a href="https://wa.me/6281385173056" target="_blank" class="btn btn-nav-cta mt-auto w-100">
       <i class="bi bi-whatsapp"></i> Contact Me on WhatsApp
@@ -173,12 +173,106 @@
   </div>
 </section>
 
+<!-- ABOUT ME / WORK EXPERIENCE -->
+<section id="about">
+  <div class="container">
+    <div class="about-overview">
+      <span class="badge-pill"><span class="dot-mint"></span>About Me</span>
+    </div>
+
+    <div class="experience-section">
+      <div class="experience-section-heading">
+        <div>
+          <span class="experience-kicker">// EXPERIENCE</span>
+          <h3>Working Experience</h3>
+        </div>
+        <span class="experience-count">05 ROLES</span>
+      </div>
+
+      <div class="experience-grid">
+        <article class="experience-entry experience-entry-featured">
+          <div class="experience-entry-heading">
+            <div>
+              <h4>Backend Programmer</h4>
+              <p class="experience-company">IDS Skincare International Pte. Ltd. <span>(JYSK Group)</span></p>
+            </div>
+            <span class="experience-period">Feb 2019 – Oct 2026</span>
+          </div>
+          <p class="experience-location"><i class="bi bi-geo-alt" aria-hidden="true"></i> Remote / Greater Jakarta</p>
+          <ul class="experience-highlights">
+            <li>Architected and maintained scalable Laravel/PHP backend systems and RESTful APIs, including database migrations and role-based access control with Spatie Laravel Permission.</li>
+            <li>Integrated Atome, LatitudePay, and SGePay payment gateways with e-commerce cart and checkout flows.</li>
+            <li>Built appointment and reservation workflows, product variant management, and administrative dashboards.</li>
+          </ul>
+        </article>
+
+        <article class="experience-entry">
+          <div class="experience-entry-heading">
+            <div>
+              <h4>Full-Stack Programmer</h4>
+              <p class="experience-company">Himalaya Indo Karya <span>(HIK Studio)</span></p>
+            </div>
+            <span class="experience-period">Sep 2018 – Nov 2018</span>
+          </div>
+          <p class="experience-location"><i class="bi bi-geo-alt" aria-hidden="true"></i> South Tangerang</p>
+          <ul class="experience-highlights">
+            <li>Built Laravel/PHP and MySQL applications with JavaScript, jQuery, HTML5, and CSS3.</li>
+            <li>Documented system architecture with use case diagrams, activity diagrams, and ERDs.</li>
+          </ul>
+        </article>
+
+        <article class="experience-entry">
+          <div class="experience-entry-heading">
+            <div>
+              <h4>Full-Stack Programmer</h4>
+              <p class="experience-company">RajaMobil.com</p>
+            </div>
+            <span class="experience-period">Apr 2018 – Jul 2018</span>
+          </div>
+          <p class="experience-location"><i class="bi bi-geo-alt" aria-hidden="true"></i> South Jakarta</p>
+          <ul class="experience-highlights">
+            <li>Maintained high-traffic automotive web applications, resolved bugs, optimized performance, and implemented Facebook Login using OAuth 2.0.</li>
+          </ul>
+        </article>
+
+        <article class="experience-entry">
+          <div class="experience-entry-heading">
+            <div>
+              <h4>Full-Stack Programmer</h4>
+              <p class="experience-company">Elven Digital</p>
+            </div>
+            <span class="experience-period">Feb 2016 – Sep 2017</span>
+          </div>
+          <p class="experience-location"><i class="bi bi-geo-alt" aria-hidden="true"></i> Tangerang</p>
+          <ul class="experience-highlights">
+            <li>Delivered custom Laravel/PHP and MySQL applications, collaborated with project managers and clients on specifications and database schemas, and integrated RESTful APIs and payment gateways.</li>
+          </ul>
+        </article>
+
+        <article class="experience-entry">
+          <div class="experience-entry-heading">
+            <div>
+              <h4>Entry-Level Programmer (Internship)</h4>
+              <p class="experience-company">Vivasoft Pte. Ltd.</p>
+            </div>
+            <span class="experience-period">Apr 2014 – Sep 2014</span>
+          </div>
+          <p class="experience-location"><i class="bi bi-geo-alt" aria-hidden="true"></i> South Tangerang</p>
+          <ul class="experience-highlights">
+            <li>Contributed to core application logic and resolved technical issues during a software engineering internship.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- PORTFOLIO -->
 <section id="portfolio">
   <div class="container">
     <div class="d-flex justify-content-between align-items-end flex-wrap gap-3 sec-head">
       <div>
-        <span class="k">// PORTFOLIO</span>
+        <span class="badge-pill section-breadcrumb"><span class="dot-mint"></span>Portfolio</span>
         <h2>Mockup Projects</h2>
       </div>
       <p class="sec-sub">Select a project to view its preview and a brief description.</p>
@@ -299,113 +393,6 @@
         </div>
       </div>
 
-    </div>
-  </div>
-</section>
-
-<!-- ABOUT ME / WORK EXPERIENCE -->
-<section id="about">
-  <div class="container">
-    <div class="about-overview row align-items-end gy-4">
-      <div class="col-lg-5">
-        <span class="badge-pill"><span class="dot-mint"></span>About Me</span>
-        <h2 class="about-title">Building useful software, end to end.</h2>
-      </div>
-      <div class="col-lg-7">
-        <p class="about-desc">I'm a Full-Stack Developer with 7+ years of experience building scalable web applications, backend systems, RESTful APIs, and responsive interfaces.</p>
-        <p class="about-desc">My experience spans Laravel/PHP development, relational database design, payment integrations, and delivering products from architecture through production.</p>
-        <div class="d-flex flex-wrap gap-2 mt-4">
-          <span class="stack-pill">7+ Years Experience</span>
-          <span class="stack-pill">Laravel / PHP</span>
-          <span class="stack-pill">RESTful APIs</span>
-          <span class="stack-pill">Full-Stack</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="experience-section">
-      <div class="experience-section-heading">
-        <div>
-          <span class="experience-kicker">// EXPERIENCE</span>
-          <h3>Work Experience</h3>
-        </div>
-        <span class="experience-count">05 ROLES</span>
-      </div>
-
-      <div class="experience-grid">
-        <article class="experience-entry experience-entry-featured">
-          <div class="experience-entry-heading">
-            <div>
-              <h4>Backend Programmer</h4>
-              <p class="experience-company">IDS Skincare International Pte. Ltd. <span>(JYSK Group)</span></p>
-            </div>
-            <span class="experience-period">Feb 2019 – Oct 2026</span>
-          </div>
-          <p class="experience-location"><i class="bi bi-geo-alt" aria-hidden="true"></i> Remote / Greater Jakarta</p>
-          <ul class="experience-highlights">
-            <li>Architected and maintained scalable Laravel/PHP backend systems and RESTful APIs, including database migrations and role-based access control with Spatie Laravel Permission.</li>
-            <li>Integrated Atome, LatitudePay, and SGePay payment gateways with e-commerce cart and checkout flows.</li>
-            <li>Built appointment and reservation workflows, product variant management, and administrative dashboards.</li>
-          </ul>
-        </article>
-
-        <article class="experience-entry">
-          <div class="experience-entry-heading">
-            <div>
-              <h4>Full-Stack Programmer</h4>
-              <p class="experience-company">Himalaya Indo Karya <span>(HIK Studio)</span></p>
-            </div>
-            <span class="experience-period">Sep 2018 – Nov 2018</span>
-          </div>
-          <p class="experience-location"><i class="bi bi-geo-alt" aria-hidden="true"></i> Tangerang</p>
-          <ul class="experience-highlights">
-            <li>Built Laravel/PHP and MySQL applications with JavaScript, jQuery, HTML5, and CSS3.</li>
-            <li>Documented system architecture with use case diagrams, activity diagrams, and ERDs.</li>
-          </ul>
-        </article>
-
-        <article class="experience-entry">
-          <div class="experience-entry-heading">
-            <div>
-              <h4>Full-Stack Programmer</h4>
-              <p class="experience-company">RajaMobil.com</p>
-            </div>
-            <span class="experience-period">Apr 2018 – Jul 2018</span>
-          </div>
-          <p class="experience-location"><i class="bi bi-geo-alt" aria-hidden="true"></i> South Jakarta</p>
-          <ul class="experience-highlights">
-            <li>Maintained high-traffic automotive web applications, resolved bugs, optimized performance, and implemented Facebook Login using OAuth 2.0.</li>
-          </ul>
-        </article>
-
-        <article class="experience-entry">
-          <div class="experience-entry-heading">
-            <div>
-              <h4>Full-Stack Programmer</h4>
-              <p class="experience-company">Elven Digital</p>
-            </div>
-            <span class="experience-period">Feb 2016 – Sep 2017</span>
-          </div>
-          <p class="experience-location"><i class="bi bi-geo-alt" aria-hidden="true"></i> Tangerang</p>
-          <ul class="experience-highlights">
-            <li>Delivered custom Laravel/PHP and MySQL applications, collaborated with project managers and clients on specifications and database schemas, and integrated RESTful APIs and payment gateways.</li>
-          </ul>
-        </article>
-
-        <article class="experience-entry">
-          <div class="experience-entry-heading">
-            <div>
-              <h4>Entry-Level Programmer (Internship)</h4>
-              <p class="experience-company">Vivasoft Pte. Ltd.</p>
-            </div>
-            <span class="experience-period">Apr 2014 – Sep 2014</span>
-          </div>
-          <p class="experience-location"><i class="bi bi-geo-alt" aria-hidden="true"></i> Indonesia</p>
-          <ul class="experience-highlights">
-            <li>Contributed to core application logic and resolved technical issues during a software engineering internship.</li>
-          </ul>
-        </article>
-      </div>
     </div>
   </div>
 </section>
